@@ -1,0 +1,23 @@
+﻿# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# Build artifacts
+.next/
+out/
+build/
+.env
+
+# Node
+node_modules/
+package-lock.json
+
+# Database
+*.db
+*.db-journal
+
+# NOTE: .ai_build_plan.md is INTENTIONALLY NOT IGNORED to allow in-repo AI sync.
