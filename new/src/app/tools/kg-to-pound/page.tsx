@@ -68,13 +68,6 @@ export default function KgToPound() {
     }, 100);
   };
 
-  const getWeightCategory = (kgValue: number) => {
-    if (kgValue < 18.5) return { category: 'Underweight', color: 'text-blue-600', bg: 'bg-blue-50' };
-    if (kgValue < 25) return { category: 'Normal', color: 'text-green-600', bg: 'bg-green-50' };
-    if (kgValue < 30) return { category: 'Overweight', color: 'text-yellow-600', bg: 'bg-yellow-50' };
-    return { category: 'Obese', color: 'text-red-600', bg: 'bg-red-50' };
-  };
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
       {/* Header */}
@@ -188,14 +181,6 @@ export default function KgToPound() {
                     <div className="text-center p-4 bg-white rounded-lg border">
                       <div className="text-sm text-slate-600">Kilograms</div>
                       <div className="text-2xl font-bold text-blue-600">{kg} kg</div>
-                      {parseFloat(kg) > 0 && (
-                        <div className="mt-2">
-                          <div className="text-xs text-slate-500">Weight Category</div>
-                          <div className={`text-xs font-medium ${getWeightCategory(parseFloat(kg)).color}`}>
-                            {getWeightCategory(parseFloat(kg)).category}
-                          </div>
-                        </div>
-                      )}
                     </div>
                   )}
                   {pound && (

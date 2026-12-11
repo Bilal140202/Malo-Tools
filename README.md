@@ -1,16 +1,26 @@
 # Malo-Tools
 
-A single Next.js app that hosts a directory of small, self-contained browser tools: generators (invoice, QR code, barcode, ID card, certificate, name tag, SSH key pair), converters (temperature, units, kg to lb, km to miles, image formats, images to PDF, LaTeX to PDF), calculators (age, ANOVA, chi-square, summary stats, work hours), and utilities (JSON formatter, CSV to JSON, base64, word counter, kanban board, mind map, REST client, SQLite browser, screen recorder, microphone test).
+A single Next.js app that hosts a directory of small, self-contained browser tools: generators (invoice, QR code, barcode, ID card, certificate, name tag, SSH key pair), converters (temperature, units, kg to lb, km to miles, image formats, images to PDF), calculators (age, z-score, ANOVA, chi-square, summary stats, work hours), and utilities (JSON formatter, CSV to JSON, base64, word counter, kanban board, mind map, REST client, screen recorder, microphone test).
 
-75 tools are listed on the index, and 65 of them have their own page under `src/app/tools/`.
+57 tools are listed on the index, and every one of them has its own page under `src/app/tools/`.
 
 ## What actually exists
 
 - `new/` is the application. The repository root only holds a build plan.
 - Each tool is a client component: forms and canvas work in the browser, nothing is uploaded.
 - The index page (`new/src/app/page.tsx`) lists every tool with search and category filters.
-- A catch-all route (`tools/[...slug]`) covers listed tools that have no page of their own yet, so those entries open a placeholder rather than a 404.
-- `new/src/lib/db.ts` and `new/src/lib/socket.ts` are scaffold: a Prisma client and a socket.io echo handler that replies "Echo: ..." to any message. No tool uses them yet.
+- The site is a static export (`output: 'export'` in `next.config.ts`), deployed to Netlify from this repo: base directory `new`, build command `npm run build`, publish directory `out`.
+
+## Known stubs, kept off the index
+
+These pages still exist in `src/app/tools/` and are reachable by URL, but they are not listed on the index because they do not do what their name says:
+
+- `port-scanner` simulates results with `Math.random`; a browser cannot scan ports.
+- `sqlite-browser` has no SQLite engine; it fabricates query output.
+- `latex-to-pdf-converter` never produces a PDF; its download button only raises an alert.
+- `webhook-tester` points at a host that does not exist.
+
+`base64-encoder`, `color-picker` and `random-generator` also exist as pages but are surfaced as cards on the index page instead of in the tool grid.
 
 ## Run it
 
@@ -20,7 +30,7 @@ npm install
 npm run dev        # runs server.ts through tsx on top of Next
 ```
 
-`npm run build && npm start` for production. The Prisma scripts (`db:push`, `db:migrate`) exist but there is no schema in use yet.
+`npm run build` writes a static site to `new/out`; serve that folder with any static host. `npm start` (the custom `server.ts` with socket.io) is only needed for local development of the echo stub. The Prisma scripts (`db:push`, `db:migrate`) exist but there is no schema in use yet.
 
 ## What it does not do
 

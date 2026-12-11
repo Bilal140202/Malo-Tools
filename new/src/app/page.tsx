@@ -24,7 +24,6 @@ const tools = [
   { name: 'Rotary Certificate Generator', description: 'Rotary club certificates', category: 'generator', icon: ExternalLink },
   { name: 'Rotary Event Ticket Generator', description: 'Rotary event tickets', category: 'generator', icon: ExternalLink },
   { name: 'Rotary Member Directory Cards', description: 'Member directory cards', category: 'generator', icon: ExternalLink },
-  { name: 'Rotary Table Tent Generator', description: 'Table tent cards', category: 'generator', icon: ExternalLink },
   
   // Calculators (4 tools)
   { name: 'Calculator', description: 'Basic calculator for everyday calculations', category: 'calculator', icon: Calculator },
@@ -42,14 +41,10 @@ const tools = [
   { name: 'Image Converter', description: 'Convert image formats', category: 'converter', icon: ExternalLink },
   { name: 'Image to PDF', description: 'Convert images to PDF', category: 'converter', icon: ExternalLink },
   { name: 'CSV to JSON', description: 'Convert CSV to JSON format', category: 'converter', icon: ExternalLink },
-  { name: 'LaTeX to PDF Converter', description: 'Convert LaTeX to PDF', category: 'converter', icon: ExternalLink },
   
   // Development Tools (5 tools)
   { name: 'JSON Formatter', description: 'Format and validate JSON code', category: 'development', icon: FileCode },
   { name: 'REST Client', description: 'Test REST APIs', category: 'development', icon: ExternalLink },
-  { name: 'Port Scanner', description: 'Scan network ports', category: 'development', icon: ExternalLink },
-  { name: 'SQLite Browser', description: 'Browse SQLite databases', category: 'development', icon: ExternalLink },
-  { name: 'Webhook Tester', description: 'Test webhooks', category: 'development', icon: ExternalLink },
   
   // Productivity Tools (8 tools)
   { name: 'Word Counter', description: 'Count words and characters in text', category: 'productivity', icon: Type },
@@ -70,9 +65,7 @@ const tools = [
   { name: 'Z-Score Calculator', description: 'Calculate z-scores', category: 'statistics', icon: ExternalLink },
   { name: 'Correlation Coefficient', description: 'Calculate correlation', category: 'statistics', icon: ExternalLink },
   { name: 'Simple Linear Regression', description: 'Linear regression analysis', category: 'statistics', icon: ExternalLink },
-  { name: 'Multiple Linear Regression', description: 'Multiple regression analysis', category: 'statistics', icon: ExternalLink },
   { name: 'Normal Distribution Plotter', description: 'Plot normal distributions', category: 'statistics', icon: ExternalLink },
-  { name: 'Regression Statistics', description: 'Regression analysis stats', category: 'statistics', icon: ExternalLink },
   { name: 'Residual Plot Visualizer', description: 'Visualize residual plots', category: 'statistics', icon: ExternalLink },
   
   // Media Tools (7 tools)
@@ -87,7 +80,6 @@ const tools = [
   // Data & Science Tools (3 tools)
   { name: 'CSV Tools', description: 'CSV file utilities', category: 'data', icon: ExternalLink },
   { name: 'DNA RNA Transcription Translation', description: 'DNA/RNA tools', category: 'science', icon: ExternalLink },
-  { name: 'LaTeX to PDF Converter', description: 'Convert LaTeX to PDF', category: 'science', icon: ExternalLink },
 ];
 
 const categories = [

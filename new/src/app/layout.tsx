@@ -14,19 +14,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Malo Tools - 65 Free Browser Tools, No Signup",
+  title: "Malo Tools - 57 Free Browser Tools, No Signup",
   description:
-    "A directory of 65 free browser tools: generators (invoice, QR code, barcode, ID card, certificate), converters (temperature, units, image, PDF), calculators (age, z-score, regression, chi-square) and utilities (JSON formatter, CSV to JSON, base64, word counter, notepad). Everything runs in your browser; nothing is uploaded.",
+    "A directory of 57 free browser tools: generators (invoice, QR code, barcode, ID card, certificate), converters (temperature, units, image, PDF), calculators (age, z-score, regression, chi-square) and utilities (JSON formatter, CSV to JSON, base64, word counter, notepad). Everything runs in your browser; nothing is uploaded.",
   keywords: ["free online tools", "generator", "converter", "calculator", "JSON formatter", "QR code generator", "invoice generator", "no signup"],
   openGraph: {
-    title: "Malo Tools - 65 Free Browser Tools",
+    title: "Malo Tools - 57 Free Browser Tools",
     description: "Generators, converters, calculators and utilities that run in your browser. No signup.",
     siteName: "Malo Tools",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Malo Tools - 65 Free Browser Tools",
+    title: "Malo Tools - 57 Free Browser Tools",
     description: "Generators, converters, calculators and utilities that run in your browser. No signup.",
   },
 };
