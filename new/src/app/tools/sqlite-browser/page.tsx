@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Database, Upload, Download, FileText, Trash2 } from 'lucide-react';
+import { ArrowLeft, Database, Upload, Download, FileText, Trash2, Copy } from 'lucide-react';
 import Link from 'next/link';
 
 interface TableInfo {

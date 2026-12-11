@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Badge } from '@/components/ui/badge';
-import { BarChart3, Download, RefreshCw, Calculator, AlertCircle } from 'lucide-react';
+import { BarChart3, Download, RefreshCw, Calculator, AlertCircle } from '@/lib/icons';
 import { Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Area, AreaChart } from 'recharts';
 
 export default function NormalDistributionPlotter() {

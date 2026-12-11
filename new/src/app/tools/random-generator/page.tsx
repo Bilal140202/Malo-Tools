@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Dice6, Shuffle, Hash, Letters } from 'lucide-react';
+import { ArrowLeft, Dice6, Shuffle, Hash, Letters } from '@/lib/icons';
 import Link from 'next/link';
 
 type GeneratorType = 'number' | 'string' | 'password' | 'list' | 'dice';

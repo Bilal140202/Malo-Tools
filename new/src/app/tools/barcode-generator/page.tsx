@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
-import { Download, QrCode, BarChart3, Copy, RefreshCw } from 'lucide-react';
+import { Download, QrCode, BarChart3, Copy, RefreshCw } from '@/lib/icons';
 
 export default function BarcodeGenerator() {
   const [formData, setFormData] = useState({

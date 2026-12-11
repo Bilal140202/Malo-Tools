@@ -67,7 +67,7 @@ export default function IDCardGenerator() {
     alert(`Downloading ID card for: ${card.fullName}`);
   };
 
-  const getCardTemplate = (template: string, color: string) => {
+  const getCardTemplate = (card: any, template: string, color: string) => {
     const colorClasses = {
       blue: 'from-blue-500 to-blue-600',
       green: 'from-green-500 to-green-600',
@@ -314,7 +314,7 @@ export default function IDCardGenerator() {
                 </CardHeader>
                 <CardContent>
                   <div className="mb-4">
-                    {getCardTemplate(previewCard.template, previewCard.cardColor)}
+                    {getCardTemplate(previewCard, previewCard.template, previewCard.cardColor)}
                   </div>
                   <Button onClick={() => downloadCard(previewCard)} className="w-full">
                     <Download className="h-4 w-4 mr-2" />

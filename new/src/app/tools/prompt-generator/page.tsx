@@ -8,7 +8,7 @@ import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
-import { Copy, RefreshCw, Wand2, FileText, Sparkles, Lightbulb } from 'lucide-react';
+import { Copy, RefreshCw, Wand2, FileText, Sparkles, Lightbulb } from '@/lib/icons';
 
 interface PromptTemplate {
   id: string;

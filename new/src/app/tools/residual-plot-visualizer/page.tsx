@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Badge } from '@/components/ui/badge';
 import { ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Line, ReferenceLine } from 'recharts';
-import { Calculator, TrendingUp, TrendingDown, RefreshCw, Download, AlertCircle } from 'lucide-react';
+import { Calculator, TrendingUp, TrendingDown, RefreshCw, Download, AlertCircle } from '@/lib/icons';
 
 export default function ResidualPlotVisualizer() {
   const [data, setData] = useState<{x: number, y: number, predicted: number, residual: number}[]>([]);

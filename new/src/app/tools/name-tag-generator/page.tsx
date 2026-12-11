@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
-import { Download, User, Tag, Palette, Layout, FileText } from 'lucide-react';
+import { Download, User, Tag, Palette, Layout, FileText } from '@/lib/icons';
 
 export default function NameTagGenerator() {
   const [formData, setFormData] = useState({

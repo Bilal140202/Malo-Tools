@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Plus, Download, Upload, Trash2, Edit, Move, Save, RotateCcw } from 'lucide-react';
+import { ArrowLeft, Plus, Download, Upload, Trash2, Edit, Move, Save, RotateCcw } from '@/lib/icons';
 import Link from 'next/link';
 
 interface Node {

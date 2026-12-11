@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Clock, Calendar, User, DollarSign, Download, Upload, Plus, Trash2, Edit } from 'lucide-react';
+import { ArrowLeft, Clock, Calendar, User, DollarSign, Download, Upload, Plus, Trash2, Edit } from '@/lib/icons';
 import Link from 'next/link';
 
 interface TimeEntry {

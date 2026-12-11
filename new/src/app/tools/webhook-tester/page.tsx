@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Send, Copy, Download, RefreshCw, Server, CheckCircle, XCircle } from 'lucide-react';
+import { ArrowLeft, Send, Copy, Download, RefreshCw, Server, CheckCircle, XCircle } from '@/lib/icons';
 import Link from 'next/link';
 
 interface WebhookRequest {

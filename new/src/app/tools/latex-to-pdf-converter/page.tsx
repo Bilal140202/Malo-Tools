@@ -537,19 +537,19 @@ export default function LaTeXtoPDFConverter() {
                     <div>
                       <h4 className="font-semibold mb-2">Basic Commands:</h4>
                       <div className="bg-gray-50 p-3 rounded font-mono text-xs">
-                        <div>\\\\section{Title} - Section header</div>
-                        <div>\\\\textbf{Bold} - Bold text</div>
-                        <div>\\\\textit{Italic} - Italic text</div>
-                        <div>\\\\underline{Underline} - Underlined text</div>
+                        <div>{"\\\\\\\\section{Title} - Section header"}</div>
+                        <div>{"\\\\\\\\textbf{Bold} - Bold text"}</div>
+                        <div>{"\\\\\\\\textit{Italic} - Italic text"}</div>
+                        <div>{"\\\\\\\\underline{Underline} - Underlined text"}</div>
                         <div>\\\\item - List item</div>
-                        <div>\\\\begin{document} ... \\\\end{document} - Document content</div>
+                        <div>{"\\\\\\\\begin{document} ... \\\\\\\\end{document} - Document content"}</div>
                       </div>
                     </div>
                     <div>
                       <h4 className="font-semibold mb-2">Math Mode:</h4>
                       <div className="bg-gray-50 p-3 rounded font-mono text-xs">
                         <div>$x^2 + y^2 = z^2$ - Inline math</div>
-                        <div>$$\\frac{a}{b}$$ - Display math</div>
+                        <div>{"$$\\\\frac{a}{b}$$ - Display math"}</div>
                         <div>\\\\alpha, \\\\beta, \\\\gamma - Greek letters</div>
                         <div>\\\\sum, \\\\int, \\\\sqrt - Symbols</div>
                       </div>

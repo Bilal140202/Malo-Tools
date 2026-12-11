@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, Clock, Calendar, Globe } from 'lucide-react';
+import { ArrowLeft, Clock as ClockIcon, Calendar, Globe } from 'lucide-react';
 import Link from 'next/link';
 
 interface Timezone {
@@ -15,7 +15,7 @@ interface Timezone {
   date: string;
 }
 
-export default function Clock() {
+export default function ClockPage() {
   const [currentTime, setCurrentTime] = useState(new Date());
   const [timezones, setTimezones] = useState<Timezone[]>([]);
   const [is24Hour, setIs24Hour] = useState(true);
@@ -200,7 +200,7 @@ export default function Clock() {
         <Card className="mb-8 bg-white/90 backdrop-blur-sm">
           <CardHeader className="text-center">
             <CardTitle className="text-2xl flex items-center justify-center gap-2">
-              <Clock className="h-6 w-6" />
+              <ClockIcon className="h-6 w-6" />
               Current Time
             </CardTitle>
             <CardDescription className="text-lg">
@@ -312,7 +312,7 @@ export default function Clock() {
           <Card className="bg-green-50 border-green-200">
             <CardContent className="pt-6">
               <div className="flex items-center space-x-3">
-                <Clock className="h-8 w-8 text-green-600" />
+                <ClockIcon className="h-8 w-8 text-green-600" />
                 <div>
                   <div className="text-sm text-green-600">Week</div>
                   <div className="font-semibold text-green-900">

@@ -8,7 +8,7 @@ import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
-import { Calculator, BarChart3, FileText, Upload, Download } from 'lucide-react';
+import { Calculator, BarChart3, FileText, Upload, Download } from '@/lib/icons';
 
 interface RegressionResult {
   slope: number;
@@ -398,8 +398,8 @@ export default function SimpleLinearRegression() {
                       <div className="text-sm space-y-1">
                         <div>Dependent variable: Y</div>
                         <div>Independent variable: X</div>
-                        <div>Sample size: {currentResult.sampleSize}</div>
-                        <div>Model explains {(currentResult.rSquared * 100).toFixed(1)}% of variance</div>
+                        <div>{"Sample size: {currentResult.sampleSize}"}</div>
+                        <div>{"Model explains {(currentResult.rSquared * 100).toFixed(1)}% of variance"}</div>
                       </div>
                     </div>
 

@@ -14,21 +14,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
+  title: "Malo Tools - 65 Free Browser Tools, No Signup",
+  description:
+    "A directory of 65 free browser tools: generators (invoice, QR code, barcode, ID card, certificate), converters (temperature, units, image, PDF), calculators (age, z-score, regression, chi-square) and utilities (JSON formatter, CSV to JSON, base64, word counter, notepad). Everything runs in your browser; nothing is uploaded.",
+  keywords: ["free online tools", "generator", "converter", "calculator", "JSON formatter", "QR code generator", "invoice generator", "no signup"],
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Malo Tools - 65 Free Browser Tools",
+    description: "Generators, converters, calculators and utilities that run in your browser. No signup.",
+    siteName: "Malo Tools",
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    card: "summary",
+    title: "Malo Tools - 65 Free Browser Tools",
+    description: "Generators, converters, calculators and utilities that run in your browser. No signup.",
   },
 };
 

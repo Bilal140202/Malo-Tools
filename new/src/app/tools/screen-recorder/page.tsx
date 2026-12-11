@@ -1,10 +1,10 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Video, VideoOff, Download, AlertCircle, CheckCircle, Activity } from 'lucide-react';
+import { Video, VideoOff, Download, AlertCircle, CheckCircle, Activity } from '@/lib/icons';
 
 export default function ScreenRecorder() {
   const [hasDisplay, setHasDisplay] = useState(false);

@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
-import { Upload, Download, FileText, Table, AlertCircle, Info, Eye } from 'lucide-react';
+import { Upload, Download, FileText, Table, AlertCircle, Info, Eye } from '@/lib/icons';
 
 export default function CSVTools() {
   const [csvContent, setCsvContent] = useState('');
@@ -327,9 +327,9 @@ export default function CSVTools() {
                         <div key={column} className="bg-white rounded p-3 border">
                           <div className="font-medium text-sm">{column}</div>
                           <div className="text-xs text-slate-600 space-y-1">
-                            <div>Non-empty: {colStats.nonEmpty}</div>
-                            <div>Empty: {colStats.empty}</div>
-                            <div>Max length: {colStats.maxLength}</div>
+                            <div>{"Non-empty: {colStats.nonEmpty}"}</div>
+                            <div>{"Empty: {colStats.empty}"}</div>
+                            <div>{"Max length: {colStats.maxLength}"}</div>
                           </div>
                         </div>
                       ))}

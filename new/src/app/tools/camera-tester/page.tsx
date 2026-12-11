@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Camera, Video, AlertCircle, CheckCircle } from 'lucide-react';
+import { Camera, Video, AlertCircle, CheckCircle } from '@/lib/icons';
 
 export default function CameraTester() {
   const [hasCamera, setHasCamera] = useState(false);

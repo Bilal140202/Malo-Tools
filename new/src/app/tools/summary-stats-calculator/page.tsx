@@ -8,7 +8,7 @@ import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
-import { Calculator, BarChart3, FileText, Plus, Trash2, Upload, Download } from 'lucide-react';
+import { Calculator, BarChart3, FileText, Plus, Trash2, Upload, Download } from '@/lib/icons';
 
 interface StatisticalSummary {
   count: number;

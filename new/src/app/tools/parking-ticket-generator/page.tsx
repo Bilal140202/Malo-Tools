@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
-import { Download, Car, Ticket, Calendar, Clock, AlertTriangle, FileText } from 'lucide-react';
+import { Download, Car, Ticket, Calendar, Clock, AlertTriangle, FileText } from '@/lib/icons';
 
 export default function ParkingTicketGenerator() {
   const [formData, setFormData] = useState({

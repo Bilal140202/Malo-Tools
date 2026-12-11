@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
-import { ArrowLeft, FileText, Type, BarChart3 } from 'lucide-react';
+import { ArrowLeft, FileText, Type, BarChart3 } from '@/lib/icons';
 import Link from 'next/link';
 
 export default function WordCounter() {

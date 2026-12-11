@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Mic, MicOff, Volume2, VolumeX, AlertCircle, CheckCircle, Activity } from 'lucide-react';
+import { Mic, MicOff, Volume2, VolumeX, AlertCircle, CheckCircle, Activity } from '@/lib/icons';
 
 export default function MicrophoneTest() {
   const [hasMicrophone, setHasMicrophone] = useState(false);

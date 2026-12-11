@@ -42,7 +42,7 @@ const tools = [
   { name: 'Image Converter', description: 'Convert image formats', category: 'converter', icon: ExternalLink },
   { name: 'Image to PDF', description: 'Convert images to PDF', category: 'converter', icon: ExternalLink },
   { name: 'CSV to JSON', description: 'Convert CSV to JSON format', category: 'converter', icon: ExternalLink },
-  { name: 'LaTeX to PDF', description: 'Convert LaTeX to PDF', category: 'converter', icon: ExternalLink },
+  { name: 'LaTeX to PDF Converter', description: 'Convert LaTeX to PDF', category: 'converter', icon: ExternalLink },
   
   // Development Tools (5 tools)
   { name: 'JSON Formatter', description: 'Format and validate JSON code', category: 'development', icon: FileCode },
@@ -87,7 +87,7 @@ const tools = [
   // Data & Science Tools (3 tools)
   { name: 'CSV Tools', description: 'CSV file utilities', category: 'data', icon: ExternalLink },
   { name: 'DNA RNA Transcription Translation', description: 'DNA/RNA tools', category: 'science', icon: ExternalLink },
-  { name: 'LaTeX to PDF', description: 'Convert LaTeX to PDF', category: 'science', icon: ExternalLink },
+  { name: 'LaTeX to PDF Converter', description: 'Convert LaTeX to PDF', category: 'science', icon: ExternalLink },
 ];
 
 const categories = [
@@ -106,6 +106,7 @@ const categories = [
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
+  const [base64Action, setBase64Action] = useState('encode');
 
   const filteredTools = tools.filter(tool => {
     const matchesSearch = searchTerm === '' || 
@@ -631,6 +632,8 @@ export default function Home() {
                   <select 
                     id="base64-action" 
                     className="w-full p-2 border border-slate-300 rounded-lg"
+                    value={base64Action}
+                    onChange={(e) => setBase64Action(e.target.value)}
                   >
                     <option value="encode">Encode</option>
                     <option value="decode">Decode</option>
@@ -664,7 +667,7 @@ export default function Home() {
                     
                     alert(`Result: ${result}`);
                   }} className="w-full">
-                    {((document.getElementById('base64-action') as HTMLSelectElement).value === 'encode') ? 'Encode' : 'Decode'}
+                    {base64Action === 'encode' ? 'Encode' : 'Decode'}
                   </Button>
                 </div>
               </CardContent>
